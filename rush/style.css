@@ -75,12 +75,10 @@ body {
 }
 
 .avatar {
-  width: 96px;
-  height: 96px;
+  width: 84px;
+  height: 84px;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center top;
-  border: 2px solid #d1d5db;
 }
 
 .hidden {
