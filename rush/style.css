@@ -1,31 +1,114 @@
-html {
-  scroll-behavior: smooth;
+* {
+  box-sizing: border-box;
 }
 
 body {
-  padding-top: 56px;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background: #f7f8fa;
+  color: #1a1a1a;
 }
 
-.hero-home {
-  min-height: calc(100vh - 56px);
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
   align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #1d3557, #457b9d);
-  color: #ffffff;
-  text-align: center;
-  padding: 40px 16px;
+  padding: 12px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
 }
 
-.section-block {
-  padding: 80px 0;
-  min-height: 60vh;
+.navbar a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
 }
 
-.profile-avatar {
-  width: 160px;
-  height: 160px;
-  object-fit: cover;
+.navbar button,
+.filter-btn {
+  padding: 6px 12px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: #fff;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.section.alt {
+  background: #eef1f5;
+  max-width: 100%;
+}
+
+.section.alt > * {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e6ec;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.avatar {
+  width: 84px;
+  height: 84px;
   border-radius: 50%;
-  border: 4px solid #ffffff;
+  object-fit: cover;
+}
+
+.hidden {
+  display: none;
+}
+
+body.dark-mode {
+  background: #121212;
+  color: #f3f4f6;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .card {
+  background: #1e1e1e;
+  border-color: #333;
+  color: #f3f4f6;
+}
+
+body.dark-mode .section.alt {
+  background: #181818;
+}
+
+body.dark-mode .navbar button,
+body.dark-mode .filter-btn {
+  background: #2a2a2a;
+  color: #f3f4f6;
+  border-color: #555;
+}
+
+body.dark-mode .filter-btn.active {
+  background: #f3f4f6;
+  color: #121212;
 }
